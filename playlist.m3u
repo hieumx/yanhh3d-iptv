@@ -3474,7 +3474,7 @@ https://scontent-sin2-3-xx.streamrpt2.site/stream/m3u8/385ee34d-ba5c-49ab-8a06-8
 #EXTINF:-1 group-title="Huyền Huyễn;Phàm Nhân Tu Tiên", Tập 110
 #EXTVLCOPT:http-referrer=https://yanhh3d.im/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-https://scontent-sin2-3-xx.streamrpt2.site/stream/m3u8/40a851c5-1ff8-46ff-9e6e-35c08ddb5214.m3u8
+https://scontent-sin2-3-xx.streamrpt2.site/stream/m3u8/c00f970e-7881-4591-aa11-c3e8b7946953.m3u8
 #EXTINF:-1 group-title="Huyền Huyễn;Phàm Nhân Tu Tiên", Tập 111
 #EXTVLCOPT:http-referrer=https://yanhh3d.im/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
@@ -3790,7 +3790,7 @@ https://scontent-sin2-9-xx.streamrpt2.site/o2/v/t2/f2/m366/acbe089f-977b-416f-8e
 #EXTINF:-1 group-title="Huyền Huyễn;Phàm Nhân Tu Tiên", Tập 189
 #EXTVLCOPT:http-referrer=https://yanhh3d.im/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-https://scontent-sin2-7-xx.streamrpt2.site/o2/v/t2/f2/m366/bd6d974b-27b1-4f98-b44a-1d0436c61600.m3u8
+https://scontent-sin2-9-xx.streamrpt2.site/o2/v/t2/f2/m366/07bf6f1b-889d-471e-8ad9-8547a4f72a88.m3u8/stream-plain?t=a890912a64615193.1796175615
 #EXTINF:-1 group-title="Huyền Huyễn;Phàm Nhân Tu Tiên", Tập 190
 #EXTVLCOPT:http-referrer=https://yanhh3d.im/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
@@ -14033,6 +14033,34 @@ https://v7.kkphimplayer261206.com/20260718/EVOsdtrI/index.m3u8
 https://v7.kkphimplayer261206.com/20260718/JuGXKmKe/index.m3u8
 #EXTINF:-1 group-title="Chính Kịch;Báo Thù", Tập Tập 07
 https://v7.kkphimplayer261206.com/20260718/6NbI0a6R/index.m3u8
+#EXTINF:-1 group-title="Chính Kịch;Viên Ngọc Của Thần", Tập Tập 01
+https://a.kvp1202.com/20261213/f7LVNb9P/index.m3u8
+#EXTINF:-1 group-title="Chính Kịch;Viên Ngọc Của Thần", Tập Tập 02
+https://a.kvp1202.com/20261213/djMUszuJ/index.m3u8
+#EXTINF:-1 group-title="Chính Kịch;Viên Ngọc Của Thần", Tập Tập 03
+https://a.kvp1202.com/20261213/1M5h2bCX/index.m3u8
+#EXTINF:-1 group-title="Chính Kịch;Viên Ngọc Của Thần", Tập Tập 04
+https://a.kvp1202.com/20261214/P0jdsmpC/index.m3u8
+#EXTINF:-1 group-title="Chính Kịch;Viên Ngọc Của Thần", Tập Tập 05
+https://a.kvp1202.com/20261220/8m4ZsOey/index.m3u8
+#EXTINF:-1 group-title="Chính Kịch;Viên Ngọc Của Thần", Tập Tập 06
+https://a.kvp1202.com/20261221/h19spiTC/index.m3u8
+#EXTINF:-1 group-title="Chính Kịch;Rồi Đôi Mắt Sẽ Thấy", Tập Tập 01
+https://a.kvp1202.com/20261218/zISiUaux/index.m3u8
+#EXTINF:-1 group-title="Chính Kịch;Rồi Đôi Mắt Sẽ Thấy", Tập Tập 02
+https://a.kvp1202.com/20261218/8sDHbJqg/index.m3u8
+#EXTINF:-1 group-title="Chính Kịch;Rồi Đôi Mắt Sẽ Thấy", Tập Tập 03
+https://a.kvp1202.com/20261218/0mIEfNaq/index.m3u8
+#EXTINF:-1 group-title="Chính Kịch;Rồi Đôi Mắt Sẽ Thấy", Tập Tập 04
+https://a.kvp1202.com/20261218/PQ1oF6n6/index.m3u8
+#EXTINF:-1 group-title="Chính Kịch;Rồi Đôi Mắt Sẽ Thấy", Tập Tập 05
+https://a.kvp1202.com/20261218/Ve06hLn2/index.m3u8
+#EXTINF:-1 group-title="Chính Kịch;Rồi Đôi Mắt Sẽ Thấy", Tập Tập 06
+https://a.kvp1202.com/20261218/ShW9moau/index.m3u8
+#EXTINF:-1 group-title="Chính Kịch;Rồi Đôi Mắt Sẽ Thấy", Tập Tập 07
+https://a.kvp1202.com/20261218/F45RiZi3/index.m3u8
+#EXTINF:-1 group-title="Chính Kịch;Rồi Đôi Mắt Sẽ Thấy", Tập Tập 08
+https://a.kvp1202.com/20261218/PdJSZ7Jw/index.m3u8
 #EXTINF:-1 group-title="Chính Kịch;Cộng Sự Hoàn Hảo (Phần 2)", Tập Tập 01
 https://a.kvp1202.com/20261121/wMjjdNNn/index.m3u8
 #EXTINF:-1 group-title="Chính Kịch;Cộng Sự Hoàn Hảo (Phần 2)", Tập Tập 02
@@ -14109,16 +14137,6 @@ https://a.kvp1202.com/20261215/m6VdeweL/index.m3u8
 https://a.kvp1202.com/20261220/I0zDkcow/index.m3u8
 #EXTINF:-1 group-title="Hài Hước;Ông Già Tuyết 3", Tập Full
 https://a.kvp1202.com/20261220/SYBm25N6/index.m3u8
-#EXTINF:-1 group-title="Chính Kịch;Viên Ngọc Của Thần", Tập Tập 01
-https://a.kvp1202.com/20261213/f7LVNb9P/index.m3u8
-#EXTINF:-1 group-title="Chính Kịch;Viên Ngọc Của Thần", Tập Tập 02
-https://a.kvp1202.com/20261213/djMUszuJ/index.m3u8
-#EXTINF:-1 group-title="Chính Kịch;Viên Ngọc Của Thần", Tập Tập 03
-https://a.kvp1202.com/20261213/1M5h2bCX/index.m3u8
-#EXTINF:-1 group-title="Chính Kịch;Viên Ngọc Của Thần", Tập Tập 04
-https://a.kvp1202.com/20261214/P0jdsmpC/index.m3u8
-#EXTINF:-1 group-title="Chính Kịch;Viên Ngọc Của Thần", Tập Tập 05
-https://a.kvp1202.com/20261220/8m4ZsOey/index.m3u8
 #EXTINF:-1 group-title="Hành Động;Thiên Nhược Hữu Tình", Tập Full
 https://a.kvp1202.com/20261220/08tM1G8I/index.m3u8
 #EXTINF:-1 group-title="Tâm Lý;Sát Thủ Bí Ẩn", Tập Full
@@ -14127,5 +14145,3 @@ https://a.kvp1202.com/20261220/13NkpaFR/index.m3u8
 https://a.kvp1202.com/20261220/kWOGc6li/index.m3u8
 #EXTINF:-1 group-title="Chính Kịch;Câu Chuyện Cuộc Đời", Tập Full
 https://a.kvp1202.com/20261220/3ovi7yh3/index.m3u8
-#EXTINF:-1 group-title="Hài Hước;Giáng Sinh Bất Tận", Tập Full
-https://a.kvp1202.com/20261220/4N8RI8YH/index.m3u8
